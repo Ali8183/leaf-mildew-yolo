@@ -1,0 +1,86 @@
+[
+  {
+    "image": "biber-yapragi.jpg",
+    "annotated": "biber-yapragi-tespit.jpg",
+    "threshold": 0.5,
+    "mask_count": 0,
+    "detections": [
+      {
+        "class": "powdery_mildew",
+        "confidence": 0.7470585107803345,
+        "xyxy": [
+          226.2682342529297,
+          283.8775634765625,
+          430.47076416015625,
+          411.21832275390625
+        ]
+      }
+    ]
+  },
+  {
+    "image": "yaprak-1.jpg",
+    "annotated": "yaprak-1-tespit.jpg",
+    "threshold": 0.5,
+    "mask_count": 0,
+    "detections": [
+      {
+        "class": "powdery_mildew",
+        "confidence": 0.7956488728523254,
+        "xyxy": [
+          1.5765380859375,
+          302.7181396484375,
+          128.2623748779297,
+          640.0
+        ]
+      },
+      {
+        "class": "powdery_mildew",
+        "confidence": 0.7903341054916382,
+        "xyxy": [
+          164.41204833984375,
+          282.6624755859375,
+          472.98883056640625,
+          615.2713623046875
+        ]
+      }
+    ]
+  },
+  {
+    "image": "yaprak-2.jpg",
+    "annotated": "yaprak-2-tespit.jpg",
+    "threshold": 0.5,
+    "mask_count": 0,
+    "detections": [
+      {
+        "class": "powdery_mildew",
+        "confidence": 0.8113626837730408,
+        "xyxy": [
+          184.00567626953125,
+          204.5462188720703,
+          414.714599609375,
+          436.78594970703125
+        ]
+      },
+      {
+        "class": "powdery_mildew",
+        "confidence": 0.7736050486564636,
+        "xyxy": [
+          272.69622802734375,
+          100.23662567138672,
+          390.55242919921875,
+          172.62310791015625
+        ]
+      },
+      {
+        "class": "powdery_mildew",
+        "confidence": 0.6876160502433777,
+        "xyxy": [
+          79.89945983886719,
+          192.35537719726562,
+          163.88262939453125,
+          294.90545654296875
+        ]
+      }
+    ]
+  }
+]

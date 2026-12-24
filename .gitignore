@@ -1,0 +1,5 @@
+*.pt
+*.keras
+.venv/
+__pycache__/
+demo-ciktilari/
