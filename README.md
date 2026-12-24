@@ -1,5 +1,11 @@
 # Powdery mildew detection
 
+Inspect the confidence scores for candidate regions on three leaves.
+
+![Powdery mildew detection](https://raw.githubusercontent.com/Ali8183/Ali8183/main/assets/leaf.gif)
+
+*Output from review.py using saved detections. Labels are abbreviated for readability.*
+
 Locate possible powdery mildew regions on leaves with YOLO.
 
 ## Inspect the saved run
